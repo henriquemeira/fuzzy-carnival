@@ -1,0 +1,20 @@
+#:schema node_modules/wrangler/config-schema.json
+name = "activity-manager"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Database bindings
+[[d1_databases]]
+binding = "DB"
+database_name = "activity-db"
+database_id = "your-database-id-here"
+
+# Environment variables
+[vars]
+ENVIRONMENT = "development"
+
+# Development settings
+[dev]
+port = 8787
+local_protocol = "http"
